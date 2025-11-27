@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>سلة المشتريات | BookStore</title>
+    <link href="output.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" rel="stylesheet">
+</head>
+<body class="bg-gray-100">
+
+    <!-- ======= Header ======= -->
+  <header class="bg-white shadow-md p-4">
+    <div class="container mx-auto flex justify-between items-center">
+      <h1 class="text-2xl font-bold text-blue-600">📚 BookStore</h1>
+      <nav class="flex gap-6 text-lg">
+        <a href="index.html" class="hover:text-blue-500"><i class="fas fa-home"></i> الرئيسية</a>
+        <a href="account.html" class="hover:text-blue-500"><i class="fas fa-user"></i> الحساب</a>
+        <a href="car.html" class="hover:text-blue-500 relative">
+          <i class="fas fa-shopping-cart"></i>
+          <span id="cart-count" class="absolute -top-2 -right-2 bg-red-500 text-white text-xs px-1 rounded-full">0</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+
+  <!-- محتوى السلة -->
+  <main class="container mx-auto mt-8 px-4">
+    <div id="cart-items" class="space-y-3">
+      <!-- سيتم عرض المنتجات هنا -->
+    </div>
+
+    <!-- المجموع الكلي -->
+    <div class="bg-white p-4 mt-6 rounded-xl shadow-md text-center">
+      <h3 class="text-lg font-semibold text-gray-700">الإجمالي:</h3>
+      <p id="cart-total" class="text-2xl font-bold text-blue-600 mt-2">0 جنيه</p>
+    </div>
+
+    <!-- أزرار -->
+    <div class="text-center mt-6">
+      <a href="index.html" class="bg-blue-600 text-white px-5 py-2 rounded-lg hover:bg-blue-700 transition">
+        🔙 العودة للمتجر
+      </a>
+      <button onclick="clearCart()" class="bg-red-500 text-white px-5 py-2 rounded-lg hover:bg-red-600 transition ml-3">
+        🗑 تفريغ السلة
+      </button>
+    </div>
+  </main>
+
+  <script src="car.js"></script>
+</body>
+</html>

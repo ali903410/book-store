@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>تسجيل الحساب</title>
+  <link href="output.css" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" rel="stylesheet">
+</head>
+<body class="bg-gray-50 text-gray-800 flex flex-col min-h-screen">
+
+      <!-- ======= Header ======= -->
+  <header class="bg-white shadow-md p-4">
+    <div class="container mx-auto flex justify-between items-center">
+      <h1 class="text-2xl font-bold text-blue-600">📚 BookStore</h1>
+      <nav class="flex gap-6 text-lg">
+        <a href="index.html" class="hover:text-blue-500"><i class="fas fa-home"></i> الرئيسية</a>
+        <a href="account.html" class="hover:text-blue-500"><i class="fas fa-user"></i> الحساب</a>
+        <a href="car.html" class="hover:text-blue-500 relative">
+          <i class="fas fa-shopping-cart"></i>
+          <span id="cart-count" class="absolute -top-2 -right-2 bg-red-500 text-white text-xs px-1 rounded-full">0</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+
+  <!-- ======= Form ======= -->
+  <div class="flex-grow flex justify-center items-center">
+    <form class="bg-white shadow-md rounded-xl p-6 w-80">
+      <h2 class="text-2xl font-bold text-blue-600 text-center mb-4">تسجيل الحساب</h2>
+      <input type="text" placeholder="الاسم الكامل" class="w-full border rounded p-2 mb-3">
+      <input type="email" placeholder="البريد الإلكتروني" class="w-full border rounded p-2 mb-3">
+      <input type="password" placeholder="كلمة المرور" class="w-full border rounded p-2 mb-3">
+      <button class="bg-blue-600 text-white w-full py-2 rounded hover:bg-blue-700">تسجيل</button>
+    </form>
+  </div>
+
+  <!-- ======= Footer ======= -->
+  <footer class="bg-blue-600 text-white py-6 mt-10">
+    <div class="container mx-auto grid grid-cols-1 md:grid-cols-3 gap-4 text-center md:text-right">
+      <div>
+        <h3 class="text-xl font-bold mb-2">Bookstore</h3>
+        <p>أفضل مكان لشراء الكتب الإلكترونية والمطبوعة.</p>
+      </div>
+      <div>
+        <h4 class="font-semibold mb-2">تواصل معنا</h4>
+        <p>📞 01012345678</p>
+        <p>📧 bookstore@email.com</p>
+        <p>📍 القاهرة، مصر</p>
+      </div>
+      <div>
+        <h4 class="font-semibold mb-2">تابعنا</h4>
+        <div class="flex justify-center md:justify-end gap-4 text-2xl">
+          <a href="#" class="hover:text-gray-300"><i class="fab fa-facebook"></i></a>
+          <a href="#" class="hover:text-gray-300"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="hover:text-gray-300"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+    </div>
+    <p class="text-center mt-6 text-sm">© 2025 جميع الحقوق محفوظة | تم الإنشاء بواسطة علي محمد</p>
+  </footer>
+
+</body>
+</html>
